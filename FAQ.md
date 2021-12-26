@@ -27,3 +27,14 @@ You can get to the config in 2 ways, Ingame (Recommended), or by using the Confi
 
 ## I am running into an issue in where its telling me to install fabric, even though I already have it installed. How do I fix this?
 Chances are you need to install [Fabric API](https://modrinth.com/mod/fabric-api).
+
+## I have found a bug in Mineclub Expanded and I would like to report it, What do I do?
+Open an issue on this repos [Issues](https://github.com/Blobanium/mineclub-expanded/issues) page.
+
+Here's a detailed walkthrough on how to do this.
+1. Go to this mod's Issues page (should be mentioned above)
+2. Check to see if there is already an issue that describes your bug. If there is, skip steps 3-6.
+3. Click on "new issue" and select "Bug Report"
+4. Follow the instructions provided on the bug template, don't forget to set a title describing the bug report.
+5. Click on "Submit new issue" If you feel you are finished with the bug report.
+6. It is important to check back to your issue from time to time in case if a dev responds needing more information (such as crash reports). 
